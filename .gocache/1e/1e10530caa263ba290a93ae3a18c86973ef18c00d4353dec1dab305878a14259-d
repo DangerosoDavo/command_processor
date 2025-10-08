@@ -1,0 +1,4 @@
+./config.go
+./errors.go
+./processor.go
+./registry.go
